@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Kernel read map</title>
+  <desc id="desc">How much of the PS5 kernel has been read: about one percent of functions, a few megabytes of live kernel memory.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .dim  { fill: #8A8A8A; }
+      .mid  { fill: #C9C9C9; }
+      .hi   { fill: #F5F5F5; }
+      .red  { fill: #E10E26; }
+      .t12  { font-size: 12px; }
+      .t13  { font-size: 13px; }
+      .t14  { font-size: 14px; }
+      .t16  { font-size: 16px; }
+      .t34  { font-size: 34px; font-weight: 700; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="620" rx="14" fill="#0A0A0A"/>
+  <rect x="0.5" y="0.5" width="1199" height="619" rx="14" fill="none" stroke="#2A2A2A"/>
+
+  <!-- prompt -->
+  <text class="mono t14" x="56" y="52"><tspan class="red">kernel@ps5</tspan><tspan class="dim">:~$ cat coverage.map</tspan></text>
+
+  <!-- headline -->
+  <text class="mono t34 hi" x="56" y="100">READ: <tspan class="red">1%</tspan> OF THE KERNEL</text>
+  <text class="mono t13 dim" x="56" y="128">PS5 14.00 / 14.22 kernel image - one square = 1% of ~26,000 functions [E]</text>
+
+  <!-- 10x10 grid -->
+  <g>
+    <!-- row 0: first cell read (red), rest unread -->
+    <rect x="56"   y="150" width="30" height="30" rx="3" fill="#E10E26"/>
+    <rect x="92"   y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="150" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="186" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="222" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="258" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="294" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="330" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="366" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="402" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="438" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="56"   y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="92"   y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="128"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="164"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="200"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="236"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="272"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="308"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="344"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+    <rect x="380"  y="474" width="30" height="30" rx="3" fill="#141414" stroke="#2A2A2A"/>
+  </g>
+
+  <!-- side panel -->
+  <rect x="470" y="150" width="674" height="354" rx="8" fill="#141414" stroke="#2A2A2A"/>
+  <text class="mono t13 red" x="494" y="182">[ WHAT THE 1% ACTUALLY IS ]</text>
+  <text class="mono t13 mid" x="494" y="214">kernel image in memory      <tspan class="hi">62.4 MB</tspan>   <tspan class="dim">[M]</tspan></text>
+  <text class="mono t13 mid" x="494" y="238">  text / rodata / data+bss   <tspan class="hi">13.5 / 13.6 / 35.3 MB</tspan></text>
+  <text class="mono t13 mid" x="494" y="270">functions in the image      <tspan class="hi">~26,000</tspan></text>
+  <text class="mono t13 mid" x="494" y="294">functions read in depth     <tspan class="hi">~150-250</tspan>   <tspan class="dim">[E]</tspan></text>
+  <text class="mono t13 mid" x="494" y="326">live kernel pages read      <tspan class="hi">~2.3 MB</tspan>   <tspan class="dim">[E]</span></text>
+  <text class="mono t13 mid" x="494" y="350">  via GPU stale-PTE reclaims <tspan class="hi">143 x 16 KiB</tspan></text>
+  <text class="mono t13 mid" x="494" y="382">share of console RAM read   <tspan class="hi">~0.01%</tspan> of 16 GB   <tspan class="dim">[E]</tspan></text>
+
+  <line x1="494" y1="406" x2="1120" y2="406" stroke="#2A2A2A"/>
+  <text class="mono t12 red" x="494" y="432">[ WHY IT IS STILL USEFUL ]</text>
+  <text class="mono t12 mid" x="494" y="456">the 1% is concentrated on the sandbox-reachable syscall surface -</text>
+  <text class="mono t12 mid" x="494" y="476">a kernel exploit needs one reachable bug, not full coverage.</text>
+
+  <!-- scale ruler -->
+  <text class="mono t13 red" x="56" y="546">[ SCALE - LOG ]</text>
+  <line x1="120" y1="566" x2="1140" y2="566" stroke="#2A2A2A"/>
+  <line x1="120" y1="560" x2="120" y2="572" stroke="#8A8A8A"/>
+  <line x1="324" y1="560" x2="324" y2="572" stroke="#8A8A8A"/>
+  <line x1="528" y1="560" x2="528" y2="572" stroke="#8A8A8A"/>
+  <line x1="732" y1="560" x2="732" y2="572" stroke="#8A8A8A"/>
+  <line x1="936" y1="560" x2="936" y2="572" stroke="#8A8A8A"/>
+  <line x1="1140" y1="560" x2="1140" y2="572" stroke="#8A8A8A"/>
+  <rect x="114" y="562" width="12" height="8" fill="#E10E26"/>
+  <text class="mono t12 hi"   x="120" y="592">16 KiB</text>
+  <text class="mono t12 mid"  x="324" y="592">2.3 MB</text>
+  <text class="mono t12 mid"  x="528" y="592">13 MB</text>
+  <text class="mono t12 mid"  x="732" y="592">62 MB</text>
+  <text class="mono t12 mid"  x="936" y="592">103 MB</text>
+  <text class="mono t12 mid"  x="1140" y="592" text-anchor="end">16 GB</text>
+  <text class="mono t12 dim"  x="120" y="608">one GPU page</text>
+  <text class="mono t12 dim"  x="324" y="608">all reclaims</text>
+  <text class="mono t12 dim"  x="528" y="608">kernel text</text>
+  <text class="mono t12 dim"  x="732" y="608">kernel image</text>
+  <text class="mono t12 dim"  x="936" y="608">13.60 dump</text>
+  <text class="mono t12 dim"  x="1140" y="608" text-anchor="end">console RAM</text>
+</svg>
