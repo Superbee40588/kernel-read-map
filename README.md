@@ -1,9 +1,13 @@
-# Kernel read map
+﻿# Kernel read map
 
 A visual record of how much of the PS5 kernel has actually been read and
 understood so far, milestone by milestone.
 
-![Kernel read map](./kernel-map.svg)
+<div align="center">
+
+<img src="./assets/kernel-map.svg" width="900" alt="Kernel read map - about 1% of the kernel read so far" />
+
+</div>
 
 ## Milestones
 
@@ -25,3 +29,4 @@ Next update: **2%**.
 
 The chart is a hand-written SVG: black background, white/grey mono text, red
 trim, matching the profile style.
+
