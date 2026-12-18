@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
   <title id="title">Kernel read map</title>
   <desc id="desc">How much of the PS5 kernel has been read: about one percent of functions, a few megabytes of live kernel memory.</desc>
   <defs>
@@ -138,7 +138,7 @@
   <text class="mono t13 mid" x="494" y="238">  text / rodata / data+bss   <tspan class="hi">13.5 / 13.6 / 35.3 MB</tspan></text>
   <text class="mono t13 mid" x="494" y="270">functions in the image      <tspan class="hi">~26,000</tspan></text>
   <text class="mono t13 mid" x="494" y="294">functions read in depth     <tspan class="hi">~150-250</tspan>   <tspan class="dim">[E]</tspan></text>
-  <text class="mono t13 mid" x="494" y="326">live kernel pages read      <tspan class="hi">~2.3 MB</tspan>   <tspan class="dim">[E]</span></text>
+  <text class="mono t13 mid" x="494" y="326">live kernel pages read      <tspan class="hi">~2.3 MB</tspan>   <tspan class="dim">[E]</tspan></text>
   <text class="mono t13 mid" x="494" y="350">  via GPU stale-PTE reclaims <tspan class="hi">143 x 16 KiB</tspan></text>
   <text class="mono t13 mid" x="494" y="382">share of console RAM read   <tspan class="hi">~0.01%</tspan> of 16 GB   <tspan class="dim">[E]</tspan></text>
 
